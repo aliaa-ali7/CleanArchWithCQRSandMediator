@@ -1,0 +1,12 @@
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.deps.json
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.pdb
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.csproj.AssemblyReference.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.AssemblyInfoInputs.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.AssemblyInfo.cs
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.csproj.CoreCompileInputs.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\refint\CleanArchWithCQRSandMediator.Domain.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.pdb
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Domain\obj\Debug\net8.0\ref\CleanArchWithCQRSandMediator.Domain.dll

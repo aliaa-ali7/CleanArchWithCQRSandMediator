@@ -1,0 +1,15 @@
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Application.deps.json
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Application.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Application.pdb
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\bin\Debug\net8.0\CleanArchWithCQRSandMediator.Domain.pdb
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.csproj.AssemblyReference.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.AssemblyInfoInputs.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.AssemblyInfo.cs
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.csproj.CoreCompileInputs.cache
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArc.9CA27B4E.Up2Date
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\refint\CleanArchWithCQRSandMediator.Application.dll
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\CleanArchWithCQRSandMediator.Application.pdb
+D:\New folder\CleanArchWithCQRSandMediator\CleanArchWithCQRSandMediator.Application\obj\Debug\net8.0\ref\CleanArchWithCQRSandMediator.Application.dll

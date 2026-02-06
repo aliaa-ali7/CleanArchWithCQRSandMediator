@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CleanArchWithCQRSandMediator.API/CleanArchWithCQRSandMediator.API.csproj" />
+  <Project Path="CleanArchWithCQRSandMediator.Application/CleanArchWithCQRSandMediator.Application.csproj" />
+  <Project Path="CleanArchWithCQRSandMediator.Domain/CleanArchWithCQRSandMediator.Domain.csproj" />
+  <Project Path="CleanArchWithCQRSandMediator.Infra/CleanArchWithCQRSandMediator.Infra.csproj" />
+</Solution>
